@@ -184,6 +184,7 @@
       <ul>
         <li><strong>Crash reports:</strong> if the app crashes, a report with the stack trace, device model, operating system version, app version and a random installation id. It contains no account id, no email address and nothing you said or typed.</li>
         <li><strong>Server logs:</strong> like any online service, our backend provider logs requests, including IP address and time, for security and troubleshooting.</li>
+        <li><strong>Sign-in check:</strong> when you start without an account, sign in with your email, or ask for a password or confirmation email, the app runs an invisible check with Cloudflare Turnstile to keep automated sign-ups out. It runs in the app, without a puzzle. See "Service providers" for what Cloudflare receives.</li>
       </ul>
 
       <p>FlashBox does not collect your location, your contacts, your photos or an advertising id, and it contains no advertising or analytics software.</p>
@@ -232,7 +233,10 @@
         The legal bases under the GDPR are the performance of our contract with
         you (Art. 6(1)(b)) for running the app and your account, and our
         legitimate interest (Art. 6(1)(f)) in a stable and secure app for crash
-        reports and server logs.
+        reports, server logs and the sign-in check. The sign-in check reads
+        information from your device (its browser details); this is strictly
+        necessary to protect the sign-in you ask for, so it needs no separate
+        consent (§ 25(2) no. 2 TDDDG, Art. 5(3) ePrivacy Directive).
       </p>
 
       <h2 id="providers"><span class="legal__num">06</span>Service providers</h2>
@@ -240,7 +244,7 @@
       <ul>
         <li><strong>Supabase</strong> — database and sign-in. Your account, decks, cards and progress are stored in the European Union (Ireland).</li>
         <li><strong>Resend</strong> — delivery of account emails (confirmation, password and email changes). Receives your email address and the message.</li>
-        <li><strong>Cloudflare Turnstile</strong> — protection against automated sign-ups. When you start without an account, sign in with your email, or ask for a password or confirmation email, the app may run an invisible check with Cloudflare. Cloudflare receives your IP address, your device's browser details (user agent and TLS fingerprint) and our site key, never your account or email address, and uses them only to tell people from bots. Cloudflare's <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Turnstile Privacy Addendum</a> applies.</li>
+        <li><strong>Cloudflare Turnstile</strong> (Cloudflare, Inc., USA) — protection against automated sign-ups. When you start without an account, sign in with your email, or ask for a password or confirmation email, the app runs an invisible check with Cloudflare. Cloudflare receives your IP address, your device's browser details (user agent and TLS fingerprint) and our site key - never your account, your email address or anything you learn. For the check itself Cloudflare processes this on our behalf; it also uses the same signals, as its own controller, to improve its detection of bots. It states that it does not use them to identify, profile or target people. We receive only the result, a one-time token that our backend verifies and discards. How long Cloudflare keeps the signals is set out in its <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Turnstile Privacy Addendum</a> and <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</li>
         <li><strong>Google and Apple</strong> - sign-in, only if you choose it. On Android, signing in with Apple opens a page of Apple's in the browser. Their privacy policies apply to that step.</li>
         <li><strong>Google Firebase Crashlytics</strong> — crash reports, as described above.</li>
         <li><strong>Google or Apple speech services</strong> — transcription of your spoken answers, as part of your device's operating system.</li>

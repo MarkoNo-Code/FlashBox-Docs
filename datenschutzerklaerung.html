@@ -185,6 +185,7 @@
       <ul>
         <li><strong>Absturzberichte:</strong> Stürzt die App ab, entsteht ein Bericht mit Stacktrace, Gerätemodell, Version des Betriebssystems, App-Version und einer zufälligen Installationskennung. Er enthält keine Kontokennung, keine E-Mail-Adresse und nichts, was Sie gesagt oder eingegeben haben.</li>
         <li><strong>Server-Protokolle:</strong> Wie jeder Online-Dienst protokolliert unser Backend-Anbieter Anfragen samt IP-Adresse und Zeitpunkt, zur Sicherheit und Fehlersuche.</li>
+        <li><strong>Anmeldeprüfung:</strong> Wenn Sie ohne Konto starten, sich mit Ihrer E-Mail-Adresse anmelden oder eine Passwort- oder Bestätigungs-E-Mail anfordern, führt die App unsichtbar eine Prüfung mit Cloudflare Turnstile aus, um automatisierte Anmeldungen fernzuhalten. Sie läuft in der App, ohne Rätsel. Was Cloudflare dabei erhält, steht unter „Dienstleister“.</li>
       </ul>
 
       <p>FlashBox erhebt weder Ihren Standort noch Ihre Kontakte, Ihre Fotos oder eine Werbe-ID und enthält keine Werbe- oder Analyse-Software.</p>
@@ -233,7 +234,11 @@
         Rechtsgrundlagen nach der DSGVO sind die Erfüllung unseres Vertrags mit
         Ihnen (Art. 6 Abs. 1 lit. b) für den Betrieb der App und Ihres Kontos
         sowie unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f) an einer
-        stabilen und sicheren App für Absturzberichte und Server-Protokolle.
+        stabilen und sicheren App für Absturzberichte, Server-Protokolle und die
+        Anmeldeprüfung. Die Anmeldeprüfung liest Informationen von Ihrem Gerät
+        (Angaben zu seinem Browser); das ist unbedingt erforderlich, um die von
+        Ihnen gewünschte Anmeldung zu schützen, und braucht daher keine
+        gesonderte Einwilligung (§ 25 Abs. 2 Nr. 2 TDDDG).
       </p>
 
       <h2 id="providers"><span class="legal__num">06</span>Dienstleister</h2>
@@ -241,7 +246,7 @@
       <ul>
         <li><strong>Supabase</strong> — Datenbank und Anmeldung. Konto, Stapel, Karten und Fortschritt liegen in der Europäischen Union (Irland).</li>
         <li><strong>Resend</strong> — Versand der Konto-E-Mails (Bestätigung, Änderung von Passwort und E-Mail-Adresse). Erhält Ihre E-Mail-Adresse und die Nachricht.</li>
-        <li><strong>Cloudflare Turnstile</strong> — Schutz vor automatisierten Anmeldungen. Wenn Sie ohne Konto starten, sich mit Ihrer E-Mail-Adresse anmelden oder eine Passwort- oder Bestätigungs-E-Mail anfordern, kann die App unsichtbar eine Prüfung bei Cloudflare ausführen. Cloudflare erhält Ihre IP-Adresse, Angaben zum Browser Ihres Geräts (User-Agent und TLS-Fingerabdruck) und unseren Site-Key, nie Ihr Konto oder Ihre E-Mail-Adresse, und nutzt sie nur, um Menschen von Bots zu unterscheiden. Es gilt Cloudflares <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Turnstile Privacy Addendum</a>.</li>
+        <li><strong>Cloudflare Turnstile</strong> (Cloudflare, Inc., USA) — Schutz vor automatisierten Anmeldungen. Wenn Sie ohne Konto starten, sich mit Ihrer E-Mail-Adresse anmelden oder eine Passwort- oder Bestätigungs-E-Mail anfordern, führt die App unsichtbar eine Prüfung bei Cloudflare aus. Cloudflare erhält Ihre IP-Adresse, Angaben zum Browser Ihres Geräts (User-Agent und TLS-Fingerabdruck) und unseren Site-Key – nie Ihr Konto, Ihre E-Mail-Adresse oder Ihre Lerninhalte. Für die Prüfung selbst verarbeitet Cloudflare diese Daten in unserem Auftrag; dieselben Signale nutzt Cloudflare zudem als eigener Verantwortlicher, um seine Bot-Erkennung zu verbessern. Nach eigener Angabe nutzt Cloudflare sie nicht, um Personen zu identifizieren, zu profilieren oder gezielt anzusprechen. Wir erhalten nur das Ergebnis, ein einmaliges Token, das unser Backend prüft und verwirft. Wie lange Cloudflare die Signale speichert, regeln sein <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Turnstile Privacy Addendum</a> und seine <a href="https://www.cloudflare.com/privacypolicy/">Datenschutzerklärung</a>.</li>
         <li><strong>Google und Apple</strong> - Anmeldung, nur wenn Sie sie wählen. Unter Android öffnet die Anmeldung mit Apple eine Seite von Apple im Browser. Für diesen Schritt gelten deren Datenschutzerklärungen.</li>
         <li><strong>Google Firebase Crashlytics</strong> — Absturzberichte, wie oben beschrieben.</li>
         <li><strong>Sprachdienste von Google oder Apple</strong> — Umwandlung Ihrer gesprochenen Antworten in Text, als Teil des Betriebssystems Ihres Geräts.</li>
