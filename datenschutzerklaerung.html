@@ -241,6 +241,7 @@
       <ul>
         <li><strong>Supabase</strong> — Datenbank und Anmeldung. Konto, Stapel, Karten und Fortschritt liegen in der Europäischen Union (Irland).</li>
         <li><strong>Resend</strong> — Versand der Konto-E-Mails (Bestätigung, Änderung von Passwort und E-Mail-Adresse). Erhält Ihre E-Mail-Adresse und die Nachricht.</li>
+        <li><strong>Cloudflare Turnstile</strong> — Schutz vor automatisierten Anmeldungen. Wenn Sie ohne Konto starten, sich mit Ihrer E-Mail-Adresse anmelden oder eine Passwort- oder Bestätigungs-E-Mail anfordern, kann die App unsichtbar eine Prüfung bei Cloudflare ausführen. Cloudflare erhält Ihre IP-Adresse, Angaben zum Browser Ihres Geräts (User-Agent und TLS-Fingerabdruck) und unseren Site-Key, nie Ihr Konto oder Ihre E-Mail-Adresse, und nutzt sie nur, um Menschen von Bots zu unterscheiden. Es gilt Cloudflares <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Turnstile Privacy Addendum</a>.</li>
         <li><strong>Google und Apple</strong> - Anmeldung, nur wenn Sie sie wählen. Unter Android öffnet die Anmeldung mit Apple eine Seite von Apple im Browser. Für diesen Schritt gelten deren Datenschutzerklärungen.</li>
         <li><strong>Google Firebase Crashlytics</strong> — Absturzberichte, wie oben beschrieben.</li>
         <li><strong>Sprachdienste von Google oder Apple</strong> — Umwandlung Ihrer gesprochenen Antworten in Text, als Teil des Betriebssystems Ihres Geräts.</li>
@@ -251,7 +252,7 @@
       <div class="panel">
         <span class="panel__label">Hinweis zu Übermittlungen</span>
         <p>
-          Ihre Lerndaten liegen in der EU. Resend, Google und Apple können Daten
+          Ihre Lerndaten liegen in der EU. Resend, Cloudflare, Google und Apple können Daten
           ausserhalb der Schweiz, des EWR und des Vereinigten Königreichs
           verarbeiten, auch in den USA. Solche Übermittlungen erfolgen auf
           Grundlage der Auftragsverarbeitungsbedingungen der Anbieter und der

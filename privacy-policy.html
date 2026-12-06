@@ -240,6 +240,7 @@
       <ul>
         <li><strong>Supabase</strong> — database and sign-in. Your account, decks, cards and progress are stored in the European Union (Ireland).</li>
         <li><strong>Resend</strong> — delivery of account emails (confirmation, password and email changes). Receives your email address and the message.</li>
+        <li><strong>Cloudflare Turnstile</strong> — protection against automated sign-ups. When you start without an account, sign in with your email, or ask for a password or confirmation email, the app may run an invisible check with Cloudflare. Cloudflare receives your IP address, your device's browser details (user agent and TLS fingerprint) and our site key, never your account or email address, and uses them only to tell people from bots. Cloudflare's <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Turnstile Privacy Addendum</a> applies.</li>
         <li><strong>Google and Apple</strong> - sign-in, only if you choose it. On Android, signing in with Apple opens a page of Apple's in the browser. Their privacy policies apply to that step.</li>
         <li><strong>Google Firebase Crashlytics</strong> — crash reports, as described above.</li>
         <li><strong>Google or Apple speech services</strong> — transcription of your spoken answers, as part of your device's operating system.</li>
@@ -250,7 +251,7 @@
       <div class="panel">
         <span class="panel__label">Note on transfers</span>
         <p>
-          Your learning data is stored in the EU. Resend, Google and Apple may
+          Your learning data is stored in the EU. Resend, Cloudflare, Google and Apple may
           process data outside Switzerland, the EEA and the United Kingdom,
           including in the United States. Such transfers are made under the
           providers' data processing terms and the safeguards they contain
