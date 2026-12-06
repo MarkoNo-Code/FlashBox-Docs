@@ -1,7 +1,13 @@
 # FlashBox — Dokumentation
 
 Öffentliche Rechts- und Datenschutzseiten für die FlashBox-App, ausgeliefert über GitHub
-Pages: **https://markono-code.github.io/FlashBox-Docs/**
+Pages: **https://flashbox.markono.dev/**
+
+Seit 06.12.2026 unter dieser eigenen Adresse (Datei `CNAME`; DNS bei Cloudflare:
+`CNAME flashbox → markono-code.github.io`, **DNS only**, sonst kann GitHub kein
+HTTPS-Zertifikat ausstellen). Die alte Adresse `markono-code.github.io/FlashBox-Docs/…`
+leitet GitHub selbst per 301 hierher um, ältere App-Versionen funktionieren also weiter.
+`CNAME` nicht löschen, ohne die App (`LegalLinks`) und die Store-Konsolen mitzuziehen.
 
 Die Seiten sind aus den Store-Einträgen und aus der App verlinkt (Profil → Über & Hilfe, und
 die Zeile unter «Konto erstellen»). Die Seite zur Kontolöschung ist Pflicht für Google Play
